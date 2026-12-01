@@ -7,7 +7,7 @@ lombok = { module = "org.projectlombok:lombok", version = "1.18.48" }
 asm = { module = "org.ow2.asm:asm", version = "9.11.1" }
 commons-unchecked = { module = "net.lenni0451.commons:unchecked", version = "1.9.2" }
 
-junit-bom = { module = "org.junit:junit-bom", version = "5.14.4" }
+junit-bom = { module = "org.junit:junit-bom", version = "5.14.5" }
 junit-jupiter = { module = "org.junit.jupiter:junit-jupiter" }
 junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
 
